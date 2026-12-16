@@ -12,16 +12,19 @@ Node, Cloudflare Workers, Docker, and LLM APIs: Gemini, Qwen, Claude.
 | | |
 |---|---|
 | **[originarclabs.com](https://originarclabs.com)** | My company. AI software and web applications for businesses. |
-| **[IntakeArc](https://intakearc.originarclabs.com)** | AI front desk for service businesses. Reads an inbound enquiry, including photos, extracts the job details, flags safety and warranty risk, and drafts a reply the owner approves before it sends. Built on the Gemini API. *Source private.* |
-| **[NAKANJANI](https://nakanjanifh.co.za)** | Online shop for a fashion label. Cloudflare Worker with a D1 database and R2 media storage, a passcode-gated preview, and an admin panel so the owner manages their own catalogue. *Source private. Client work.* |
+| **[IntakeArc](https://intakearc.originarclabs.com)** | AI front desk for service businesses. Reads an inbound enquiry, including photos, extracts the job details, flags safety and warranty risk, and drafts a reply for the owner to send. Prices come only from the owner's own list. Built on the Gemini API. *Source private.* |
 | **[magauprojects.com](https://magauprojects.com)** | Company site for a multi-service contracting business. Cloudflare Pages. *Source private. Client work.* |
 | **[Makondo Tutoring](https://makondotutoringservices.netlify.app)** | Site for a mathematics tutoring business, with a registration form that delivers learner details to the tutor before the first lesson. *Source private. Client work.* |
 
 ## Open source
 
-Four international AI development competitions in 2026, with working software, source,
-documentation and a demo video submitted to each. The three below are public. The fourth,
-IntakeArc, is a live product and its source stays private.
+Built for international AI development competitions in 2026, with source and documentation.
+IntakeArc, above, was built for one too, but it is a live product, so its source stays private.
+
+**[aperture-desk](https://github.com/kgotsomsiza/aperture-desk)** · Alpaca AI Trading Agents Hackathon
+An options trading desk run by AI agents, on simulated money. The agents choose what to trade
+and argue against each idea. Fixed code works out every price and size, can veto any trade, and
+places the orders. *Python, MIT.*
 
 **[bastion](https://github.com/kgotsomsiza/bastion)** · AMD Developer Hackathon: ACT II
 An accuracy-first, token-efficient general-purpose agent. Classifies each task, routes it to
